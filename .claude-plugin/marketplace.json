@@ -19,7 +19,7 @@
       "name": "handoff",
       "source": {
         "source": "git-subdir",
-        "url": "orzilca/agent-handoff-skills",
+        "url": "https://github.com/orzilca/agent-handoff-skills.git",
         "path": "dist/claude-plugin"
       },
       "description": "Capture a session to a handoff file before context degrades, then load it in a fresh session. Offers a handoff when context gets large; nothing runs without you asking.",
