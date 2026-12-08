@@ -10,6 +10,14 @@ For when your Mac's disk is full. Claude runs only a read-only scan, explains wh
 
 macOS only.
 
+### handoff
+
+For when the context window gets large. `/handoff:prepare` writes the session's state (decisions, dead ends, key files, next steps) to a handoff file; `/handoff:continue` loads it in a fresh session, briefs you, and waits. Source and builds for other agents (Codex, Cursor, Gemini, Grok): [orzilca/agent-handoff-skills](https://github.com/orzilca/agent-handoff-skills).
+
+```
+/plugin install handoff@orzilca-skills
+```
+
 ## Install
 
 In Claude Code (2.1.275 or later):

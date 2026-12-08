@@ -14,6 +14,17 @@
       "description": "Find what's filling your Mac's disk with a read-only scan, then get one-line cleanup commands to run yourself. Never deletes anything on its own.",
       "category": "productivity",
       "keywords": ["macos", "disk-space", "disk-cleanup", "storage", "cache"]
+    },
+    {
+      "name": "handoff",
+      "source": {
+        "source": "git-subdir",
+        "url": "orzilca/agent-handoff-skills",
+        "path": "dist/claude-plugin"
+      },
+      "description": "Capture a session to a handoff file before context degrades, then load it in a fresh session. Offers a handoff when context gets large; nothing runs without you asking.",
+      "category": "productivity",
+      "keywords": ["handoff", "context", "session", "resume"]
     }
   ]
 }
